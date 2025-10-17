@@ -1,60 +1,31 @@
-
+html,
 body {
-    margin: 0;
-    padding: 0;
-    height: 100vh;
+    background-color: aqua;
     display: flex;
+    height: 100%;
+    width: 100%;
     justify-content: center;
     align-items: center;
-    background-image: url(/img/img1.jpg);
-    background-size: cover;
-    background-position: center;
-    
+
+
 
 }
 
 .container {
-    width: 500px;
-    height: 250px;
-    background-color: rgb(14, 136, 176);
-    border-radius: 10px;
     display: flex;
-    flex-direction: column;
-    justify-content: center;
+    flex-direction: center;
     align-items: center;
-    img {
-        width: 100px;
-        height: 100px;
-        border-radius: 60%;
-        margin-bottom: 30px;
-
-
-    }
+    justify-content: center;
+    height: 400px;
+    width: 60%;
+    object-fit: cover;
+    text-align: center;
+    transition: opacity 1s ease-in-out;
+    opacity: 1;
 }
 
 
-.pwdforgot {
-    display: flex;
-    flex-direction: row;
-    justify-content: flex-end;
-    margin-right: 20px;
-    width: calc(100% - 20px);
+
+.fade-out {
+    opacity: 0;
 }
-
-.pwdforgot .text{
-    margin-right: 15px;
-}
-
-.textInput{
-    margin-bottom: 10px;
-}
-
-#loginButton{
-    width: 150px;
-    height: 25px;
-    border: none;
-   background-color: rgb(188, 188, 61);
-   border-radius: 25%;
-}
-
-
