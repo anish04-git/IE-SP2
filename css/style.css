@@ -1,31 +1,33 @@
 html,
 body {
     background-color: aqua;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
     display: flex;
-    height: 100%;
+    justify-content: center;
     width: 100%;
-    justify-content: center;
-    align-items: center;
-
-
-
+    height: 100px;
 }
 
-.container {
+.header{
+    width: 100%;
+    height: 100px;
+    background-color: rgb(255, 0, 0);
     display: flex;
-    flex-direction: center;
-    align-items: center;
-    justify-content: center;
-    height: 400px;
-    width: 60%;
-    object-fit: cover;
-    text-align: center;
-    transition: opacity 1s ease-in-out;
-    opacity: 1;
+    flex-direction: row;
+    
+
 }
 
-
-
-.fade-out {
-    opacity: 0;
+.title{
+    width: 200px;
+}
+.itemList{
+    width: calc(100% - 200px);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: right;
+    background-color: yellowgreen;
 }
